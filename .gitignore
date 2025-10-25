@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE and Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+.DS_Store
+*.iml
+*.iws
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+*.cover
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+*.log
+
+# Database files (generated during exercises)
+# Note: Some .db files may be part of educational materials
+# Uncomment the line below if you want to ignore all databases:
+# *.db
+# *.sqlite
+# *.sqlite3
+
+# Temporary files
+*.orig
+*.rej
+*.pyc
+*.pyo
+*.class
+out/
+*.tmproj
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Autograder submissions (if needed)
+# */assignment/autograder/submission/
+# */assignment/autograder/mount/
+
+CLAUDE.md
